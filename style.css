@@ -70,8 +70,8 @@
 
     }
     .profile{
-        width:400px;
-        height:400px;
+        width:250px;
+        height:250px;
         border-radius: 50%;
         background:url("./harish1.jpeg");
         background-size:cover;
@@ -198,7 +198,7 @@
         background:#080b16;
         color:#bdc6d8;
     }
-    @media(max-width:850px){
+    @media(max-width: 600px){
         header{
             padding: 15px 5%;
 
@@ -216,8 +216,8 @@
             font-size:40px;
         }
         .profile{
-            width:400px;
-            height: 400px;
+            width:150px;
+            height: 150px;
             border-radius: 50%;
             background:url("./harish1.jpeg");
             background-size:cover;

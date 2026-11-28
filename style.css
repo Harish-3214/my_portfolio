@@ -198,7 +198,7 @@
         background:#080b16;
         color:#bdc6d8;
     }
-    @media(max-width: 600px){
+    @media(max-width: 850px){
         header{
             padding: 15px 5%;
 
@@ -215,7 +215,8 @@
         .home h1{
             font-size:40px;
         }
-        .profile{
+        @media(max-width :600px){
+            .profile{
             width:150px;
             height: 150px;
             border-radius: 50%;
@@ -225,6 +226,7 @@
             background-repeat:no-repeat;
             display:block;
             margin:0 auto;
+            }
         }
         .skills-grid,.project-grid{
             grid-template-columns: repeat(2,1fr);
